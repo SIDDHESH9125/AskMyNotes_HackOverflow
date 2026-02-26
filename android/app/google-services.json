@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "429319793084",
+    "project_id": "askmynotes-ed015",
+    "storage_bucket": "askmynotes-ed015.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:429319793084:android:ccc288c4973d2c29ad63b9",
+        "android_client_info": {
+          "package_name": "com.siddhesh.edutrace"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "429319793084-uudh70ll9th2af9abcold4237m2b97pl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.siddhesh.edutrace",
+            "certificate_hash": "d0092a39bd2fc726c5c845ba5ec7462daebb1769"
+          }
+        },
+        {
+          "client_id": "429319793084-t6l8mfa0kfbnhts6coe27jl62rcm9qrh.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4vYd3EZB644nuoN3tmJLsPIQpmh8yS4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "429319793084-t6l8mfa0kfbnhts6coe27jl62rcm9qrh.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "429319793084-rjbra1g3d2tug5b21bd3od8fntm4jqv8.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.siddhesh.edutrace"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
